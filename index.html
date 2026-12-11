@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КАТЮРЬЕ · Екатерина Герасимова — режиссёр, арт-директор, AI-продакшн</title>
+  <meta name="description" content="Портфолио Екатерины Герасимовой (Катюрье): режиссура, рекламные концепции, fashion-фильмы, тизеры и AI-продакшн для брендов." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- QUIET EDITORIAL HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-wordmark">КАТЮРЬЕ</span>
+        <span class="brand-sep" aria-hidden="true">·</span>
+        <span class="brand-subname">Екатерина Герасимова</span>
+      </a>
+      <nav class="site-nav" aria-label="Навигация">
+        <a href="#works">Работы</a>
+        <a href="#approach">Подход</a>
+        <a href="#brands">Для брендов</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- FIRST SCREEN: AUTHOR PORTRAIT + QUIET STATEMENT -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker" id="authorRole"></p>
+          <h1 class="hero-title">
+            Режиссура, дизайн и&nbsp;киноязык<br />
+            <em>в&nbsp;симбиозе с&nbsp;ИИ</em>
+          </h1>
+          <p class="hero-lead" id="introLead"></p>
+          <p class="hero-bio" id="introBio"></p>
+          <div class="hero-links">
+            <a href="#works" class="text-action text-action-primary">Смотреть работы ↓</a>
+            <a href="https://t.me/katurje" target="_blank" rel="noopener" class="text-action">Написать в Telegram ↗</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <img src="media/author/portrait-bw.jpg" alt="Екатерина Герасимова (Катюрье)" />
+          <figcaption>Екатерина Герасимова · Санкт-Петербург</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SELECTED WORKS (TRUE UNCROPPED ASPECT RATIOS) -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="works-bar">
+          <h2 class="section-heading">Работы</h2>
+          <div class="filters" id="projectFilters" role="tablist" aria-label="Категории работ"></div>
+        </div>
+
+        <div class="works-list" id="worksGrid">
+          <!-- Генерируется из data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- AUTHOR MANIFESTO: APPROACH & SYMBIOSIS -->
+    <section class="section section-ruled" id="approach">
+      <div class="container">
+        <p class="section-label">Подход</p>
+        <div class="manifesto-grid">
+          <blockquote class="manifesto-quote" id="manifestoQuote"></blockquote>
+          <div class="manifesto-body" id="manifestoBody"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR BRANDS: COMMERCIAL VALUE WITHOUT CLICHÉS -->
+    <section class="section section-ruled" id="brands">
+      <div class="container">
+        <p class="section-label">Для брендов</p>
+        <div class="brands-header">
+          <h2 class="brands-headline" id="brandsHeadline"></h2>
+          <p class="brands-intro" id="brandsIntro"></p>
+        </div>
+
+        <div class="brands-points" id="brandsPoints"></div>
+
+        <p class="brands-formats" id="brandsFormats"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- QUIET DARK EDITORIAL FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-head">
+        <p class="footer-kicker">Контакты</p>
+        <h2 class="footer-title">Обсудим <em>ваш&nbsp;проект</em></h2>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://t.me/katurje" target="_blank" rel="noopener" class="footer-contact">
+          <span class="contact-top">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M21 4L2.8 11.2c-.8.3-.8 1.4.1 1.7l4.6 1.5 1.8 5.4c.2.7 1.1.9 1.6.4l2.6-2.5 4.8 3.5c.6.5 1.5.1 1.7-.7L22.5 5.4c.2-.9-.6-1.7-1.5-1.4z"/>
+              <path d="M8.5 14.4L18.5 7.5"/>
+            </svg>
+            <span>Telegram</span>
+          </span>
+          <span class="contact-val">@katurje ↗</span>
+        </a>
+
+        <a href="https://www.instagram.com/ekaterina.gerasimova_spb" target="_blank" rel="noopener" class="footer-contact">
+          <span class="contact-top">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Instagram</span>
+          </span>
+          <span class="contact-val">ekaterina.gerasimova_spb ↗</span>
+        </a>
+
+        <div class="footer-contact footer-contact-email">
+          <a href="mailto:katurje@mail.ru" class="email-main">
+            <span class="contact-top">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="1.5"/>
+                <path d="M3.5 6l8.5 7 8.5-7"/>
+              </svg>
+              <span>Почта</span>
+            </span>
+            <span class="contact-val">katurje@mail.ru ↗</span>
+          </a>
+          <button type="button" class="copy-inline" id="copyEmailBtn" data-email="katurje@mail.ru">
+            <span id="copyEmailText">Скопировать адрес</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 КАТЮРЬЕ · Екатерина Герасимова</span>
+        <span>Санкт-Петербург</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE SCREENING MODAL -->
+  <div class="modal-backdrop" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-shell">
+      <div class="modal-bar">
+        <div class="modal-bar-meta">
+          <span id="modalCategory"></span>
+          <span class="sep">·</span>
+          <span id="modalStatus"></span>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Закрыть проект">
+          Закрыть ✕
+        </button>
+      </div>
+
+      <div class="modal-scroll" id="modalScroll">
+        <div class="modal-stage" id="modalStage"></div>
+
+        <div class="modal-body">
+          <div class="modal-header-block">
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <p class="modal-subtitle" id="modalSubtitle"></p>
+          </div>
+
+          <div class="modal-columns">
+            <div class="modal-col">
+              <p class="modal-label">Концепция</p>
+              <p class="modal-text" id="modalConcept"></p>
+            </div>
+            <div class="modal-col">
+              <p class="modal-label">Роль автора</p>
+              <p class="modal-text" id="modalRole"></p>
+            </div>
+            <div class="modal-col">
+              <p class="modal-label">Задача и смысл</p>
+              <p class="modal-text" id="modalValue"></p>
+            </div>
+          </div>
+
+          <!-- Из чего собран проект + сравнение продукта + стоп-кадры -->
+          <div class="modal-extra" id="modalExtra"></div>
+
+          <div class="modal-footer-nav">
+            <button type="button" class="btn-link" id="modalPrev">← Предыдущая работа</button>
+            <a href="https://t.me/katurje" target="_blank" rel="noopener" class="text-action text-action-primary">Обсудить проект ↗</a>
+            <button type="button" class="btn-link" id="modalNext">Следующая работа →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN IMAGE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Закрыть">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Назад">←</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Вперёд">→</button>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

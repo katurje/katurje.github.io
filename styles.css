@@ -1,0 +1,1176 @@
+/* ==========================================================================
+   КАТЮРЬЕ · ЕКАТЕРИНА ГЕРАСИМОВА
+   Timeless Russian Editorial Portfolio (Baron & Baron / Division / Lotta Nieminen spirit)
+   ========================================================================== */
+
+:root {
+  --bg: #F6F5F2;
+  --surface: #FFFFFF;
+  --ink: #141413;
+  --body: #3B3A37;
+  --muted: #7B7973;
+  --rule: #E0DDD7;
+
+  --dark: #0E0E0D;
+  --dark-rule: #262624;
+  --dark-muted: #98968F;
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Golos Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --container: 1280px;
+  --gutter: clamp(20px, 4.5vw, 56px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.62;
+  overflow-x: hidden;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* ==========================================================================
+   HEADER (WHISPER-QUIET, TIMELESS)
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(246, 245, 242, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.brand-wordmark {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1;
+}
+
+.brand-sep {
+  color: var(--muted);
+}
+
+.brand-subname {
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.site-nav a {
+  font-size: 13.5px;
+  color: var(--body);
+  position: relative;
+  padding-bottom: 2px;
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   HERO (AUTHOR PORTRAIT AT THE TOP, CALM EDITORIAL BALANCE)
+   ========================================================================== */
+
+.hero {
+  padding: clamp(44px, 6vw, 84px) 0 clamp(64px, 7vw, 108px);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(260px, 0.78fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: center;
+}
+
+.hero-kicker {
+  margin: 0 0 24px;
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.hero-title {
+  margin: 0 0 32px;
+  font-family: var(--font-display);
+  font-size: clamp(42px, 5.6vw, 76px);
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.hero-title em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.hero-lead {
+  margin: 0 0 18px;
+  max-width: 560px;
+  font-size: 16.5px;
+  line-height: 1.62;
+  color: var(--ink);
+}
+
+.hero-bio {
+  margin: 0 0 36px;
+  max-width: 560px;
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--body);
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+}
+
+.text-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--body);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.text-action:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.text-action-primary {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.hero-portrait {
+  margin: 0;
+  max-width: 390px;
+  width: 100%;
+  justify-self: end;
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #E6E4DF;
+}
+
+.hero-portrait figcaption {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* ==========================================================================
+   SECTIONS & QUIET NAVIGATION
+   ========================================================================== */
+
+.section {
+  padding: clamp(64px, 7.5vw, 112px) 0;
+}
+
+.section-ruled {
+  border-top: 1px solid var(--rule);
+}
+
+.section-label {
+  margin: 0 0 28px;
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.section-heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   WORKS SECTION — STRICT ORIGINAL ASPECT RATIOS (ZERO CROPPING!)
+   ========================================================================== */
+
+.works-bar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  padding-bottom: 24px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.filter-btn {
+  font-size: 14px;
+  color: var(--muted);
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover {
+  color: var(--ink);
+}
+
+.filter-btn.is-active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* Editorial Gallery Rows — preserves EXACT native video/photo proportions */
+.works-list {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(44px, 5vw, 76px) clamp(20px, 3vw, 40px);
+  align-items: end;
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  width: 100%;
+  grid-column: span 6;
+}
+
+/* Equal-height proportional row for vertical fashion pair (WYSH 9:16 + TOPTOP 849:1200) */
+.works-pair-vertical {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 1020px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.5625fr 0.7075fr;
+  gap: clamp(20px, 3vw, 40px);
+  align-items: start;
+}
+
+.works-pair-vertical .work-card {
+  grid-column: auto !important;
+}
+
+/* Widescreen 16:9 rows — clean 2-up pairs in exact 16:9 */
+.works-list[data-filter="all"] .work-card[data-id="zarina"]   { grid-column: span 6; }
+.works-list[data-filter="all"] .work-card[data-id="hands"]    { grid-column: span 6; }
+.works-list[data-filter="all"] .work-card[data-id="valkyrie"] { grid-column: span 6; }
+.works-list[data-filter="all"] .work-card[data-id="aurum"]    { grid-column: span 6; }
+
+/* Editorial 3-frame triptych */
+.works-list[data-filter="all"] .work-card[data-id="menshikov"] { grid-column: span 12; }
+
+/* Filtered states */
+.works-list[data-filter="fashion"] .work-card[data-id="zarina"] {
+  grid-column: 1 / -1;
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+.works-list[data-filter="commercial"] .work-card,
+.works-list[data-filter="editorial"] .work-card {
+  grid-column: span 12;
+}
+
+.works-list[data-filter="commercial"] .work-card {
+  max-width: 920px;
+}
+
+/* STRICT UNCROPPED MEDIA CONTAINERS */
+.work-media {
+  position: relative;
+  width: 100%;
+  background: var(--dark);
+  overflow: hidden;
+}
+
+.work-media.ratio-9-16  { aspect-ratio: 9 / 16; }
+.work-media.ratio-16-9  { aspect-ratio: 16 / 9; }
+.work-media.ratio-12-17 { aspect-ratio: 849 / 1200; }
+.work-media.ratio-3-4   { aspect-ratio: 3 / 4; }
+
+.work-poster,
+.work-preview-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--dark);
+  transition: transform 0.8s var(--ease), opacity 0.35s ease;
+}
+
+.work-preview-video {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.work-card.is-playing .work-preview-video {
+  opacity: 1;
+}
+
+.work-card:hover .work-poster {
+  transform: scale(1.018);
+}
+
+/* Quiet minimal play cue — no flashy boxes */
+.work-play-cue {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65);
+  pointer-events: none;
+}
+
+/* Menshikov full-width 3-frame exact 3:4 triptych */
+.work-triptych {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  background: transparent;
+}
+
+.work-triptych-item {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #E8E6E1;
+}
+
+.work-triptych-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.8s var(--ease);
+}
+
+.work-card:hover .work-triptych-item img {
+  transform: scale(1.018);
+}
+
+/* Clean quiet typography below every frame */
+.work-info {
+  padding-top: 16px;
+}
+
+.work-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.work-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(23px, 2.15vw, 29px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.work-sub {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.work-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.58;
+  color: var(--body);
+  max-width: 62ch;
+}
+
+/* ==========================================================================
+   MANIFESTO — APPROACH & SYMBIOSIS (ZERO NUMBERS, PURE EDITORIAL PROSE)
+   ========================================================================== */
+
+.manifesto-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+
+.manifesto-quote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(30px, 3.3vw, 44px);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.manifesto-body {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.manifesto-item h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.manifesto-item p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--body);
+}
+
+/* ==========================================================================
+   FOR BRANDS (CALM EDITORIAL LAYOUT — NO NUMBERED BOXES)
+   ========================================================================== */
+
+.brands-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(24px, 5vw, 72px);
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.brands-headline {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4.1vw, 56px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+.brands-intro {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--body);
+}
+
+.brands-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px clamp(32px, 5vw, 72px);
+  padding: 40px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand-point h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.brand-point p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--body);
+}
+
+.brands-formats {
+  margin: 28px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  max-width: 680px;
+}
+
+/* ==========================================================================
+   QUIET DARK FOOTER WITH TELEGRAM, INSTAGRAM & EMAIL
+   ========================================================================== */
+
+.site-footer {
+  background: var(--dark);
+  color: #F6F5F2;
+  padding: clamp(68px, 8vw, 108px) 0 40px;
+}
+
+.footer-head {
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--dark-rule);
+}
+
+.footer-kicker {
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  color: var(--dark-muted);
+}
+
+.footer-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5.4vw, 72px);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+}
+
+.footer-title em {
+  font-style: italic;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--dark-rule);
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 34px 24px 34px 0;
+  border-right: 1px solid var(--dark-rule);
+  transition: opacity 0.2s ease;
+}
+
+.footer-contact:not(:first-child) {
+  padding-left: 32px;
+}
+
+.footer-contact:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+a.footer-contact:hover,
+.email-main:hover {
+  opacity: 0.72;
+}
+
+.email-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: opacity 0.2s ease;
+}
+
+.contact-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--dark-muted);
+}
+
+.contact-icon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.contact-val {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+
+.copy-inline {
+  align-self: flex-start;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--dark-muted);
+  border-bottom: 1px solid var(--dark-rule);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.copy-inline:hover {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.footer-bottom {
+  padding-top: 26px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--dark-muted);
+}
+
+/* ==========================================================================
+   CASE SCREENING MODAL (VIDEO + INGREDIENTS + STILLS)
+   ========================================================================== */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(12, 12, 11, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(10px, 2.2vw, 28px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.26s ease, visibility 0.26s ease;
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-shell {
+  width: 100%;
+  max-width: 1120px;
+  max-height: 92vh;
+  background: var(--bg);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--dark-rule);
+}
+
+.modal-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 24px;
+  background: var(--dark);
+  color: #F6F5F2;
+  border-bottom: 1px solid var(--dark-rule);
+}
+
+.modal-bar-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--dark-muted);
+}
+
+.modal-bar-meta #modalCategory {
+  color: #FFFFFF;
+}
+
+.modal-close {
+  font-size: 12.5px;
+  color: #F6F5F2;
+  padding: 4px 10px;
+  border: 1px solid var(--dark-rule);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.modal-close:hover {
+  background: #FFFFFF;
+  color: var(--dark);
+}
+
+.modal-scroll {
+  overflow-y: auto;
+  flex: 1 1 auto;
+}
+
+.modal-stage {
+  background: var(--dark);
+  padding: clamp(18px, 3vw, 36px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-video-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.modal-video-wrap.is-vertical video {
+  max-height: 74vh;
+  width: auto;
+  max-width: 100%;
+  background: #000000;
+}
+
+.modal-video-wrap.is-horizontal video {
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  max-height: 70vh;
+  background: #000000;
+}
+
+.modal-gallery-stage {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.modal-gallery-stage.is-spreads {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.gallery-thumb {
+  display: flex;
+  flex-direction: column;
+  background: #171716;
+  border: 1px solid var(--dark-rule);
+  overflow: hidden;
+  text-align: left;
+  cursor: zoom-in;
+}
+
+.gallery-thumb img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gallery-thumb-cap {
+  padding: 10px 12px;
+  font-size: 11.5px;
+  color: #CFCFC9;
+  background: #131312;
+}
+
+.modal-body {
+  padding: clamp(24px, 3.5vw, 48px);
+}
+
+.modal-header-block {
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.modal-title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.4vw, 42px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.modal-subtitle {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.modal-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.modal-label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.modal-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.64;
+  color: var(--body);
+}
+
+/* «Из чего собран проект» — Ingredients strip */
+.extra-section {
+  padding-top: 28px;
+  margin-top: 32px;
+  border-top: 1px solid var(--rule);
+}
+
+.extra-heading {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.extra-note {
+  margin: 0 0 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ingredients-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+
+.ingredient-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  cursor: zoom-in;
+}
+
+.ingredient-frame {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #ECEAE5;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ingredient-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.55s var(--ease);
+}
+
+.ingredient-card:hover .ingredient-frame img {
+  transform: scale(1.03);
+}
+
+.ingredient-cap {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--body);
+}
+
+/* Comparison Diptych (WYSH catalog vs film) */
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.comparison-card {
+  margin: 0;
+  cursor: zoom-in;
+}
+
+.comparison-frame {
+  aspect-ratio: 4 / 4.4;
+  background: #F5F5F5;
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+
+.comparison-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.comparison-card figcaption {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* Film Stills Strip — true native ratios */
+.stills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.still-btn {
+  overflow: hidden;
+  background: var(--dark);
+  aspect-ratio: 16 / 9;
+  cursor: zoom-in;
+}
+
+.still-btn.is-vertical {
+  aspect-ratio: 9 / 16;
+}
+
+.still-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s var(--ease);
+}
+
+.still-btn:hover img {
+  transform: scale(1.03);
+}
+
+.modal-footer-nav {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.btn-link {
+  font-size: 13.5px;
+  color: var(--body);
+  padding: 6px 0;
+  transition: color 0.2s ease;
+}
+
+.btn-link:hover {
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   FULLSCREEN LIGHTBOX
+   ========================================================================== */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: rgba(10, 10, 9, 0.94);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 64px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox-figure {
+  margin: 0;
+  max-width: 90vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.lightbox-figure figcaption {
+  font-size: 13px;
+  color: #D2D0CA;
+  text-align: center;
+}
+
+.lightbox-close,
+.lightbox-nav {
+  position: fixed;
+  color: #FFFFFF;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: rgba(14, 14, 13, 0.65);
+  transition: background 0.2s ease;
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.lightbox-close { top: 20px; right: 20px; }
+.lightbox-prev  { left: 20px; top: 50%; transform: translateY(-50%); }
+.lightbox-next  { right: 20px; top: 50%; transform: translateY(-50%); }
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-grid,
+  .manifesto-grid,
+  .brands-header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-portrait {
+    justify-self: start;
+    max-width: 340px;
+  }
+
+  .modal-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ingredients-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .site-nav,
+  .brand-sep,
+  .brand-subname {
+    display: none;
+  }
+
+  .works-pair-vertical {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .works-list .work-card,
+  .works-list[data-filter="all"] .work-card,
+  .works-list[data-filter="fashion"] .work-card {
+    grid-column: 1 / -1 !important;
+    max-width: 100%;
+  }
+
+  .work-head {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .work-triptych {
+    gap: 6px;
+  }
+
+  .brands-points,
+  .footer-links,
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-contact {
+    border-right: none;
+    border-bottom: 1px solid var(--dark-rule);
+    padding: 24px 0 !important;
+  }
+
+  .footer-contact:last-child {
+    border-bottom: none;
+  }
+
+  .lightbox {
+    padding: 24px 16px;
+  }
+}
