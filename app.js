@@ -32,31 +32,59 @@
   let lightboxIndex = 0;
 
   // --------------------------------------------------------------------------
+  // 0. RUSSIAN TYPOGRAF (NO HANGING PREPOSITIONS, 1-3 LETTER WORDS, OR ORPHANS)
+  // --------------------------------------------------------------------------
+
+  function fixTypography(str) {
+    if (!str || typeof str !== 'string') return str;
+    let out = str;
+    // Bind em-dash to preceding word
+    out = out.replace(/ +—/g, '\u00A0—');
+    // Bind Russian particles (бы, же, ли) to preceding word
+    out = out.replace(/ +(бы|же|ли)(?=[\s.,!?;:»)\u00A0]|$)/gi, '\u00A0$1');
+    // Bind ALL words of 1–3 letters to the following word (looped for chains)
+    const shortWordRe = /(^|[\s«(„"'\u00A0])([А-Яа-яЁёA-Za-z]{1,3}) +(?=[А-Яа-яЁёA-Za-z0-9«(„"'])/g;
+    let prev;
+    do {
+      prev = out;
+      out = out.replace(shortWordRe, '$1$2\u00A0');
+    } while (out !== prev);
+    // Bind numbers to following noun ("20 лет", "5 полос", "7 кадров")
+    out = out.replace(/(^|[\s«(„"'\u00A0])(\d+) +(?=[А-Яа-яЁёA-Za-z])/g, '$1$2\u00A0');
+    // Prevent a lonely short orphan word at the very end of a paragraph
+    const parts = out.trim().split(/ +/);
+    if (parts.length >= 4) {
+      out = out.replace(/ +([^\s\u00A0]{1,7}[.!?»)]?)$/, '\u00A0$1');
+    }
+    return out;
+  }
+
+  // --------------------------------------------------------------------------
   // 1. FILL EDITORIAL TEXT SECTIONS FROM DATA.JS
   // --------------------------------------------------------------------------
 
   document.getElementById('authorRole').textContent = `${data.author.role} · ${data.author.city}`;
-  document.getElementById('introLead').textContent  = data.author.introLead;
-  document.getElementById('introBio').textContent   = data.author.introBio;
+  document.getElementById('introLead').textContent  = fixTypography(data.author.introLead);
+  document.getElementById('introBio').textContent   = fixTypography(data.author.introBio);
 
-  manifestoQuote.textContent = `«${data.manifesto.quote}»`;
+  manifestoQuote.textContent = fixTypography(`«${data.manifesto.quote}»`);
   manifestoBody.innerHTML = data.manifesto.paragraphs
     .map(item => `
       <div class="manifesto-item">
-        <h3>${item.heading}</h3>
-        <p>${item.text}</p>
+        <h3>${fixTypography(item.heading)}</h3>
+        <p>${fixTypography(item.text)}</p>
       </div>
     `)
     .join('');
 
-  brandsHeadline.textContent = data.forBrands.headline;
-  brandsIntro.textContent    = data.forBrands.intro;
-  brandsFormats.textContent  = data.forBrands.formatsNote;
+  brandsHeadline.textContent = fixTypography(data.forBrands.headline);
+  brandsIntro.textContent    = fixTypography(data.forBrands.intro);
+  brandsFormats.textContent  = fixTypography(data.forBrands.formatsNote);
   brandsPoints.innerHTML = data.forBrands.points
     .map(pt => `
       <div class="brand-point">
-        <h3>${pt.title}</h3>
-        <p>${pt.text}</p>
+        <h3>${fixTypography(pt.title)}</h3>
+        <p>${fixTypography(pt.text)}</p>
       </div>
     `)
     .join('');
@@ -140,10 +168,10 @@
         ${mediaHtml}
         <div class="work-info">
           <div class="work-head">
-            <h3 class="work-title">${p.title}</h3>
+            <h3 class="work-title">${fixTypography(p.title)}</h3>
             <span class="work-sub">${p.subtitle}</span>
           </div>
-          <p class="work-desc">${p.shortDesc}</p>
+          <p class="work-desc">${fixTypography(p.shortDesc)}</p>
         </div>
       </button>
     `;
@@ -244,12 +272,12 @@
     stopModalVideo();
 
     document.getElementById('modalCategory').textContent = p.categoryLabel;
-    document.getElementById('modalStatus').textContent   = p.status;
-    document.getElementById('modalTitle').textContent    = p.title;
+    document.getElementById('modalStatus').textContent   = fixTypography(p.status);
+    document.getElementById('modalTitle').textContent    = fixTypography(p.title);
     document.getElementById('modalSubtitle').textContent = `${p.subtitle} · ${p.year}`;
-    document.getElementById('modalConcept').textContent  = p.concept;
-    document.getElementById('modalRole').textContent     = p.role;
-    document.getElementById('modalValue').textContent    = p.value;
+    document.getElementById('modalConcept').textContent  = fixTypography(p.concept);
+    document.getElementById('modalRole').textContent     = fixTypography(p.role);
+    document.getElementById('modalValue').textContent    = fixTypography(p.value);
 
     // 1. Main cinema / gallery stage
     if (p.type === 'video') {
@@ -266,7 +294,7 @@
           ${p.gallery.map((g, i) => `
             <button type="button" class="gallery-thumb" data-lb-group="gallery" data-lb-index="${i}">
               <img src="${g.src}" alt="${g.caption}" loading="lazy" />
-              <span class="gallery-thumb-cap">${g.caption}</span>
+              <span class="gallery-thumb-cap">${fixTypography(g.caption)}</span>
             </button>
           `).join('')}
         </div>
@@ -279,15 +307,15 @@
     if (p.ingredients && p.ingredients.length) {
       extraHtml += `
         <div class="extra-section">
-          <h3 class="extra-heading">Из чего собран проект</h3>
-          <p class="extra-note">Исходные материалы, кастинг, одежда, продукт и референсы, из которых выстраивался визуальный мир работы.</p>
+          <h3 class="extra-heading">${fixTypography('Из чего собран проект')}</h3>
+          <p class="extra-note">${fixTypography('Исходные материалы, кастинг, одежда, продукт и референсы, из которых выстраивался визуальный мир работы.')}</p>
           <div class="ingredients-grid">
             ${p.ingredients.map((item, i) => `
               <figure class="ingredient-card" data-lb-group="ingredients" data-lb-index="${i}">
                 <div class="ingredient-frame">
                   <img src="${item.src}" alt="${item.caption}" loading="lazy" />
                 </div>
-                <figcaption class="ingredient-cap">${item.caption}</figcaption>
+                <figcaption class="ingredient-cap">${fixTypography(item.caption)}</figcaption>
               </figure>
             `).join('')}
           </div>
@@ -298,7 +326,7 @@
     if (p.comparison) {
       extraHtml += `
         <div class="extra-section">
-          <h3 class="extra-heading">${p.comparison.title}</h3>
+          <h3 class="extra-heading">${fixTypography(p.comparison.title)}</h3>
           <div class="comparison-grid">
             <figure class="comparison-card" data-lb-group="comparison" data-lb-index="0">
               <div class="comparison-frame">
@@ -321,7 +349,7 @@
       const vertClass = p.aspect === '9:16' ? ' is-vertical' : '';
       extraHtml += `
         <div class="extra-section">
-          <h3 class="extra-heading">Кадры из ролика</h3>
+          <h3 class="extra-heading">${fixTypography('Кадры из ролика')}</h3>
           <div class="stills-grid">
             ${p.stills.map((src, i) => `
               <button type="button" class="still-btn${vertClass}" data-lb-group="stills" data-lb-index="${i}">

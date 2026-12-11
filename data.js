@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
   brand: 'КАТЮРЬЕ',
   author: {
     name: 'Екатерина Герасимова',
-    role: 'Режиссёр мультимедиа · арт-директор · AI-продакшн',
+    role: 'Режиссёр мультимедиа · арт-директор',
     city: 'Санкт-Петербург',
     year: '2026',
     portrait: 'media/author/portrait-bw.jpg?v=3',
@@ -17,8 +17,8 @@ window.PORTFOLIO_DATA = {
     instagramHandle: 'ekaterina.gerasimova_spb',
     instagramUrl: 'https://www.instagram.com/ekaterina.gerasimova_spb',
     email: 'katurje@mail.ru',
-    introLead: 'Придумываю рекламные концепции и\u00A0снимаю визуальные истории\u00A0— для fashion-брендов, кино, музыки и\u00A0коммерческих кампаний. От\u00A0идеи и\u00A0сценария до\u00A0финального монтажа и\u00A0звука.',
-    introBio: 'Почти 20\u00A0лет в\u00A0графическом дизайне и\u00A0визуальных коммуникациях. Режиссура мультимедиа и\u00A0звукорежиссура, музыкальное и\u00A0психологическое образование, повышение квалификации по\u00A0операторскому искусству и\u00A0фотографии. Эта база позволяет работать не\u00A0только со\u00A0светом, кадром и\u00A0ритмом, но\u00A0и\u00A0с\u00A0живой человеческой эмоцией.'
+    introLead: 'Создаю рекламные кампании, fashion-истории, кинотизеры и\u00A0музыкальные видео на\u00A0уровне реализма живой съёмки. От\u00A0идеи и\u00A0сценария до\u00A0финального монтажа и\u00A0звука.',
+    introBio: 'Профильное высшее образование\u00A0— режиссура мультимедиа. 20\u00A0лет в\u00A0визуальных коммуникациях: графический дизайн, опыт на\u00A0ТВ и\u00A0звукорежиссура. Музыкальное и\u00A0психологическое образование, повышение квалификации по\u00A0операторскому искусству и\u00A0фотографии. Эта база позволяет работать не\u00A0только со\u00A0светом, кадром и\u00A0ритмом, но\u00A0и\u00A0с\u00A0живой человеческой эмоцией.'
   },
 
   categories: [
@@ -33,7 +33,7 @@ window.PORTFOLIO_DATA = {
     {
       id: 'wysh',
       title: 'WYSH — «и хоть бы хны.»',
-      subtitle: 'Модный ролик · 9:16 · 0:22',
+      subtitle: 'Ролик для бренда обуви · 9:16 · 0:22',
       category: 'fashion',
       categoryLabel: 'Fashion',
       type: 'video',
@@ -47,10 +47,11 @@ window.PORTFOLIO_DATA = {
       role: 'Идея, сценарий, режиссура, кастинг и стилизация образа, перенос реального товара, AI-продакшн, монтаж и звук.',
       value: 'Вертикальный формат 9:16 создан сразу под соцсети: ручная камера, смена крупностей, узнаваемый культурный код и неожиданный финал удерживают внимание. Концепция масштабируется в серию роликов под разные коллекции.',
       ingredients: [
-        { src: 'media/ingredients/wysh-model.jpg',  caption: 'Кастинг и образ героини' },
-        { src: 'media/ingredients/wysh-outfit.jpg', caption: 'Стилизация и гардероб' },
-        { src: 'media/ingredients/wysh-shoes.jpg',  caption: 'Реальный товар · каталог WYSH' },
-        { src: 'media/ingredients/wysh-horse.jpg',  caption: 'Референс партнёра в кадре' }
+        { src: 'media/ingredients/wysh-model.jpg',    caption: 'Кастинг и образ героини' },
+        { src: 'media/ingredients/wysh-outfit.jpg',   caption: 'Стилизация и гардероб' },
+        { src: 'media/ingredients/wysh-shoes.jpg',    caption: 'Реальный товар · каталог WYSH' },
+        { src: 'media/ingredients/wysh-horse.jpg',    caption: 'Референс партнёра в кадре' },
+        { src: 'media/ingredients/wysh-location.jpg', caption: 'Локация · городская улица' }
       ],
       comparison: {
         title: 'Реальный товар и кадр из фильма',
@@ -82,9 +83,10 @@ window.PORTFOLIO_DATA = {
       role: 'Концепция кампейна, арт-дирекция, цветовая палитра, стилизация реальных позиций дропа, AI-фотосессия и вёрстка макета.',
       value: 'Цельная визуальная система от ключевого имиджа до лукбука — бренд может сразу тестировать идею в digital и наружной рекламе без сложного натурного продакшна в метро.',
       ingredients: [
-        { src: 'media/ingredients/toptop-model.jpg', caption: 'Модель и посадка образа' },
-        { src: 'media/ingredients/toptop-metro.jpg', caption: 'Референс архитектуры станции' },
-        { src: 'media/toptop/page-1.jpg',            caption: 'Палитра, стратегия и мудборд дропа' }
+        { src: 'media/ingredients/toptop-model.jpg?v=2',  caption: 'Авторская модель · Nika' },
+        { src: 'media/ingredients/toptop-outfit.jpg',     caption: 'Одежда и детали образа' },
+        { src: 'media/ingredients/toptop-boots.jpg',      caption: 'Обувь из дропа · TOPTOP' },
+        { src: 'media/ingredients/toptop-metro.jpg?v=2',  caption: 'Локация · метро «Автово»' }
       ],
       gallery: [
         { src: 'media/toptop/page-1.jpg', caption: 'Ключевой имидж, палитра и мудборд' },
@@ -111,10 +113,10 @@ window.PORTFOLIO_DATA = {
       role: 'Режиссёрская концепция, сценарий, художественная постановка, подбор интерьеров и образа, AI-продакшн, монтаж и звук.',
       value: 'Эмоциональная сезонная кампания, которая мгновенно считывается аудиторией и создаёт нужное праздничное состояние без аренды винтажных квартир, декораций и реквизита.',
       ingredients: [
-        { src: 'media/ingredients/zarina-model.jpg',    caption: 'Кастинг и портрет героини' },
-        { src: 'media/ingredients/zarina-dress.jpg',    caption: 'Референс платья' },
-        { src: 'media/ingredients/zarina-outfit.jpg',   caption: 'Верхняя одежда и образ' },
-        { src: 'media/ingredients/zarina-interior.jpg', caption: 'Референс интерьера квартиры' }
+        { src: 'media/ingredients/zarina-model.jpg',        caption: 'Кастинг и портрет героини' },
+        { src: 'media/ingredients/zarina-dress.jpg',        caption: 'Референс реквизита · хрусталь' },
+        { src: 'media/ingredients/zarina-outfit.jpg',       caption: 'Гардероб и детали образа' },
+        { src: 'media/ingredients/zarina-interior.jpg?v=2', caption: 'Референс интерьера квартиры' }
       ],
       stills: [
         'media/stills/zarina-1.jpg',
@@ -140,10 +142,9 @@ window.PORTFOLIO_DATA = {
       role: 'Сценарная адаптация, режиссура, свет и мизансцены, AI-продакшн актёрских сцен и метаморфоз, озвучка, монтаж и звук.',
       value: 'Позволяет режиссёрам и продюсерам увидеть и показать инвесторам атмосферу, кастинг и визуальный мир будущего фильма ещё до выхода на площадку.',
       ingredients: [
-        { src: 'media/ingredients/hands-donjuan.jpg', caption: 'Референс образа дона Хуана' },
-        { src: 'media/ingredients/hands-carlos.jpg',  caption: 'Референс образа Карлоса' },
-        { src: 'media/ingredients/hands-scene1.jpg',  caption: 'Ключевой кадр: пустыня Сонора' },
-        { src: 'media/ingredients/hands-scene2.jpg',  caption: 'Ключевой кадр: ночной Лос-Анджелес' }
+        { src: 'media/ingredients/hands-donjuan.jpg',    caption: 'Референс образа дона Хуана' },
+        { src: 'media/ingredients/hands-carlos.jpg?v=2', caption: 'Референс образа Карлоса' },
+        { src: 'media/ingredients/hands-books.jpg',      caption: 'Основа · тексты книг К. Кастанеды' }
       ],
       stills: [
         'media/stills/hands-1.jpg',
@@ -169,10 +170,10 @@ window.PORTFOLIO_DATA = {
       role: 'Режиссура, визуальная метафора, постановка динамичных планов, синхронизация с вокалом и ритмом, AI-продакшн, монтаж.',
       value: 'Сильный видеоанонс для релиза артиста в соцсетях ещё до съёмок клипа — с визуальным масштабом, который в живом продакшне требует больших бюджетов и сложной графики.',
       ingredients: [
-        { src: 'media/ingredients/valkyrie-heroine.jpg', caption: 'Героиня до трансформации' },
-        { src: 'media/ingredients/valkyrie-armor.jpg',   caption: 'Образ Валькирии и доспехи' },
-        { src: 'media/ingredients/valkyrie-room.jpg',    caption: 'Локация: комната с зеркалом' },
-        { src: 'media/ingredients/valkyrie-roof.jpg',    caption: 'Локация: крыша под дождём' }
+        { src: 'media/ingredients/valkyrie-singer.jpg',   caption: 'Артист · Валерия Bearwolf' },
+        { src: 'media/ingredients/valkyrie-costumes.jpg', caption: 'Образы героини и доспехи Валькирии' },
+        { src: 'media/ingredients/valkyrie-room.jpg',     caption: 'Локация: комната с зеркалом' },
+        { src: 'media/ingredients/valkyrie-roof.jpg',     caption: 'Локация: крыша под дождём' }
       ],
       stills: [
         'media/stills/valkyrie-1.jpg',
@@ -201,6 +202,7 @@ window.PORTFOLIO_DATA = {
         { src: 'media/ingredients/aurum-facade.jpg',   caption: 'Архитектура ЖК «Аурум»' },
         { src: 'media/ingredients/aurum-bedroom.jpg',  caption: 'Интерьер спальни' },
         { src: 'media/ingredients/aurum-mom.jpg',      caption: 'Кастинг: мама' },
+        { src: 'media/ingredients/aurum-dad.jpg',      caption: 'Кастинг: папа' },
         { src: 'media/ingredients/aurum-daughter.jpg', caption: 'Кастинг: дочка' }
       ],
       stills: [
@@ -226,8 +228,9 @@ window.PORTFOLIO_DATA = {
       role: 'Арт-дирекция, стилистика, световое решение, сохранение портретной целостности во всех семи кадрах. Некоммерческий художественный проект.',
       value: 'Показывает уровень натуральности, работы с кожей, тканью и естественным светом — базу для имиджевых съёмок, лукбуков и журнальных обложек.',
       ingredients: [
-        { src: 'media/ingredients/menshikov-ref1.jpg', caption: 'Референс характера и портрета' },
-        { src: 'media/ingredients/menshikov-ref2.jpg', caption: 'Референс локации и света · яхта' }
+        { src: 'media/ingredients/menshikov-char1.jpg',  caption: 'Референс характера · Олег Меньшиков' },
+        { src: 'media/ingredients/menshikov-char2.jpg',  caption: 'Референс портрета и пластики' },
+        { src: 'media/ingredients/menshikov-angles.jpg', caption: 'Референс ракурсов, одежды и света' }
       ],
       gallery: [
         { src: 'media/menshikov/5.jpg', caption: 'Природная палитра и естественный свет' },
@@ -242,11 +245,11 @@ window.PORTFOLIO_DATA = {
   ],
 
   manifesto: {
-    quote: 'ИИ\u00A0— это только разум, без\u00A0чувств и\u00A0эмоций. Человек\u00A0— это чувства. Сильный результат рождается в\u00A0симбиозе.',
+    quote: 'ИИ\u00A0— это калькулятор, разум в\u00A0чистом виде, без\u00A0чувств и\u00A0эмоций. Человек\u00A0— это душа, чувства и\u00A0творчество, прожитый и\u00A0переработанный жизненный опыт. Сильный результат рождается в\u00A0симбиозе.',
     paragraphs: [
       {
         heading: 'Инструмент, а\u00A0не\u00A0автор',
-        text: 'ИИ\u00A0не\u00A0умеет творить сам по\u00A0себе\u00A0— всё творчество начинается с\u00A0человека. Первичны всегда личность и\u00A0идея; любые визуальные приёмы и\u00A0эффекты нужны только для того, чтобы её\u00A0раскрыть.'
+        text: 'ИИ\u00A0не\u00A0умеет творить сам по\u00A0себе\u00A0— всё творчество начинается с\u00A0человека. Личность и\u00A0идея\u00A0— первичны. Любые визуальные приёмы и\u00A0эффекты нужны только для того, чтобы её\u00A0раскрыть.'
       },
       {
         heading: 'Против одинаковой «красивости»',
@@ -260,7 +263,7 @@ window.PORTFOLIO_DATA = {
   },
 
   forBrands: {
-    headline: 'Люди покупают не\u00A0вещь\u00A0— они покупают ощущение себя',
+    headline: 'Люди покупают не\u00A0вещь или\u00A0услугу\u00A0— они покупают ощущение себя',
     intro: 'Туфли, платье или квартира сами по\u00A0себе\u00A0— это просто характеристики. Решение о\u00A0покупке рождается из\u00A0состояния: кем человек себя чувствует в\u00A0этой вещи, какое настроение она ему даёт. Одинаковые стерильные ИИ-ролики этого не\u00A0передают\u00A0— их пролистывают за\u00A0секунду.',
     points: [
       {
@@ -280,6 +283,6 @@ window.PORTFOLIO_DATA = {
         text: 'Точный перенос вашей модели, ткани и\u00A0цвета в\u00A0сцены, которые в\u00A0классической съёмке стоили\u00A0бы миллионов или заняли недели подготовки.'
       }
     ],
-    formatsNote: 'Открыта к\u00A0разовым рекламным кампаниям, регулярному производству контента и\u00A0работе в\u00A0составе креативных команд, брендов и\u00A0продакшнов.'
+    formatsNote: 'Полный цикл под\u00A0ключ\u00A0— от\u00A0брифа и\u00A0концепции до\u00A0готовых роликов и\u00A0макетов в\u00A0нужных форматах. Открыта к\u00A0разовым рекламным кампаниям, регулярному производству контента и\u00A0работе в\u00A0составе креативных команд, брендов и\u00A0продакшнов.'
   }
 };
