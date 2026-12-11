@@ -11,7 +11,7 @@ window.PORTFOLIO_DATA = {
     role: 'Режиссёр мультимедиа · арт-директор · AI-продакшн',
     city: 'Санкт-Петербург',
     year: '2026',
-    portrait: 'media/author/portrait-bw.jpg',
+    portrait: 'media/author/portrait-bw.jpg?v=2',
     telegramHandle: '@katurje',
     telegramUrl: 'https://t.me/katurje',
     instagramHandle: 'ekaterina.gerasimova_spb',
