@@ -188,7 +188,7 @@ button {
 }
 
 .hero-kicker {
-  margin: 0 0 clamp(36px, 4vw, 48px);
+  margin: 0 0 clamp(46px, 5vw, 60px);
   font-size: 12.5px;
   letter-spacing: 0.04em;
   color: var(--muted);
@@ -328,7 +328,7 @@ button {
 }
 
 .section-heading-spaced {
-  margin-bottom: clamp(24px, 3vw, 36px);
+  margin-bottom: clamp(36px, 4.5vw, 54px);
 }
 
 /* ==========================================================================
@@ -554,7 +554,7 @@ button {
   font-style: italic;
   font-size: clamp(21px, 2.2vw, 28px);
   font-weight: 500;
-  line-height: 1.38;
+  line-height: 1.24;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
@@ -565,7 +565,7 @@ button {
   font-weight: 400;
   font-size: 2.3em;
   line-height: 0;
-  vertical-align: -0.34em;
+  vertical-align: -0.37em;
   color: var(--ink);
 }
 
@@ -617,7 +617,7 @@ button {
   font-style: italic;
   font-size: clamp(23px, 2.4vw, 31px);
   font-weight: 500;
-  line-height: 1.28;
+  line-height: 1.24;
   letter-spacing: -0.01em;
 }
 
