@@ -563,14 +563,14 @@ button {
   font-family: var(--font-display);
   font-style: normal;
   font-weight: 400;
-  font-size: 2.15em;
+  font-size: 2.3em;
   line-height: 0;
-  vertical-align: -0.06em;
+  vertical-align: -0.34em;
   color: var(--ink);
 }
 
 .manifesto-quote .quote-open {
-  margin-right: 0.08em;
+  margin-right: 0.06em;
 }
 
 .manifesto-quote .quote-close {

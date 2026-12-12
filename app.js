@@ -67,7 +67,7 @@
   document.getElementById('introLead').textContent  = fixTypography(data.author.introLead);
   document.getElementById('introBio').textContent   = fixTypography(data.author.introBio);
 
-  manifestoQuote.innerHTML = `<span class="quote-mark quote-open">«</span>${fixTypography(data.manifesto.quote)}<span class="quote-mark quote-close">»</span>`;
+  manifestoQuote.innerHTML = `<span class="quote-mark quote-open">“</span>${fixTypography(data.manifesto.quote)}<span class="quote-mark quote-close">”</span>`;
   manifestoBody.innerHTML = data.manifesto.paragraphs
     .map(item => `
       <div class="manifesto-item">
