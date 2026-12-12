@@ -148,6 +148,7 @@ button {
 
 .brand-subname {
   font-size: 13px;
+  font-weight: 500;
   line-height: 1;
   color: var(--ink);
   letter-spacing: 0.01em;
