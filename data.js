@@ -22,7 +22,7 @@ window.PORTFOLIO_DATA = {
   },
 
   categories: [
-    { id: 'all',        label: 'Все работы' },
+    { id: 'all',        label: 'Все' },
     { id: 'fashion',    label: 'Fashion' },
     { id: 'cinema',     label: 'Кино и музыка' },
     { id: 'commercial', label: 'Реклама' },
