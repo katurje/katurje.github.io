@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
 
@@ -71,8 +71,14 @@
           <p class="hero-lead" id="introLead"></p>
           <p class="hero-bio" id="introBio"></p>
           <div class="hero-links">
-            <a href="#works" class="text-action text-action-primary">Смотреть работы ↓</a>
-            <a href="https://t.me/katurje" target="_blank" rel="noopener" class="text-action">Написать в&nbsp;Telegram ↗</a>
+            <a href="#works" class="text-action text-action-primary">
+              <span>Смотреть работы</span>
+              <svg class="link-arrow link-arrow-down" viewBox="0 0 12 12" width="11" height="11" fill="none" aria-hidden="true"><path d="M6 2.25V9.75M2.75 6.75L6 9.75L9.25 6.75" stroke="currentColor" stroke-width="1.05" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+            </a>
+            <a href="https://t.me/katurje" target="_blank" rel="noopener" class="text-action">
+              <span>Написать в&nbsp;Telegram</span>
+              <svg class="link-arrow link-arrow-ext" viewBox="0 0 12 12" width="11" height="11" fill="none" aria-hidden="true"><path d="M3 9L9 3M4 3H9V8" stroke="currentColor" stroke-width="1.05" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+            </a>
           </div>
         </div>
 
@@ -135,16 +141,25 @@
 
       <div class="footer-links">
         <a href="https://t.me/katurje" target="_blank" rel="noopener" class="footer-contact">
-          <span class="contact-val">Telegram ↗</span>
+          <span class="contact-val">
+            <span>Telegram</span>
+            <svg class="link-arrow link-arrow-ext" viewBox="0 0 12 12" width="12" height="12" fill="none" aria-hidden="true"><path d="M3 9L9 3M4 3H9V8" stroke="currentColor" stroke-width="1.05" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+          </span>
         </a>
 
         <a href="https://www.instagram.com/ekaterina.gerasimova_spb" target="_blank" rel="noopener" class="footer-contact">
-          <span class="contact-val">Instagram ↗</span>
+          <span class="contact-val">
+            <span>Instagram</span>
+            <svg class="link-arrow link-arrow-ext" viewBox="0 0 12 12" width="12" height="12" fill="none" aria-hidden="true"><path d="M3 9L9 3M4 3H9V8" stroke="currentColor" stroke-width="1.05" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+          </span>
         </a>
 
         <div class="footer-contact footer-contact-email">
           <a href="mailto:katurje@mail.ru" class="email-main">
-            <span class="contact-val">Написать на&nbsp;почту ↗</span>
+            <span class="contact-val">
+              <span>Написать на&nbsp;почту</span>
+              <svg class="link-arrow link-arrow-ext" viewBox="0 0 12 12" width="12" height="12" fill="none" aria-hidden="true"><path d="M3 9L9 3M4 3H9V8" stroke="currentColor" stroke-width="1.05" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+            </span>
           </a>
           <button type="button" class="copy-inline" id="copyEmailBtn" data-email="katurje@mail.ru">
             <span id="copyEmailText">Скопировать адрес</span>
@@ -202,7 +217,10 @@
 
           <div class="modal-footer-nav">
             <button type="button" class="btn-link" id="modalPrev">← Предыдущая работа</button>
-            <a href="https://t.me/katurje" target="_blank" rel="noopener" class="text-action text-action-primary">Обсудить проект ↗</a>
+            <a href="https://t.me/katurje" target="_blank" rel="noopener" class="text-action text-action-primary">
+              <span>Обсудить проект</span>
+              <svg class="link-arrow link-arrow-ext" viewBox="0 0 12 12" width="11" height="11" fill="none" aria-hidden="true"><path d="M3 9L9 3M4 3H9V8" stroke="currentColor" stroke-width="1.05" stroke-linecap="square" stroke-linejoin="miter"/></svg>
+            </a>
             <button type="button" class="btn-link" id="modalNext">Следующая работа →</button>
           </div>
         </div>
