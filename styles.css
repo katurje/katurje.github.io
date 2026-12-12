@@ -1170,9 +1170,14 @@ a.footer-contact:hover,
 
 @media (max-width: 768px) {
   .site-nav,
-  .brand-sep,
-  .brand-subname {
+  .brand-sep {
     display: none;
+  }
+
+  .brand-lockup {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
   }
 
   .works-pair-vertical {
