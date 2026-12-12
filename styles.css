@@ -649,7 +649,7 @@ button {
 .site-footer {
   background: var(--dark);
   color: #F6F5F2;
-  padding: clamp(56px, 7vw, 96px) 0 40px;
+  padding: clamp(36px, 5.5vw, 76px) 0 40px;
 }
 
 .footer-head {
