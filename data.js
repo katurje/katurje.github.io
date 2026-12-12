@@ -214,7 +214,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'menshikov',
-      title: 'Олег Меньшиков — Средиземноморье',
+      title: 'Олег Меньшиков',
       subtitle: 'Концептуальная AI-фотосессия · 7 кадров',
       category: 'editorial',
       categoryLabel: 'Фотосессии',
