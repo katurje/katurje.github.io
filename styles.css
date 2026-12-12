@@ -181,19 +181,19 @@ button {
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.42fr) minmax(260px, 0.75fr);
-  gap: clamp(32px, 5.5vw, 76px);
+  gap: clamp(44px, 5.5vw, 76px);
   align-items: center;
 }
 
 .hero-kicker {
-  margin: 0 0 24px;
+  margin: 0 0 8px;
   font-size: 12.5px;
   letter-spacing: 0.04em;
   color: var(--muted);
 }
 
 .hero-title {
-  margin: 0 0 32px;
+  margin: 0 0 clamp(28px, 3vw, 36px);
   font-family: var(--font-display);
   font-size: clamp(40px, 5.2vw, 70px);
   font-weight: 400;
@@ -208,7 +208,7 @@ button {
 }
 
 .hero-lead {
-  margin: 0 0 20px;
+  margin: 0 0 14px;
   max-width: 600px;
   font-family: var(--font-italic);
   font-style: italic;
@@ -220,10 +220,10 @@ button {
 }
 
 .hero-bio {
-  margin: 0 0 36px;
+  margin: 0 0 clamp(28px, 3vw, 36px);
   max-width: 560px;
   font-size: 14.5px;
-  line-height: 1.36;
+  line-height: 1.42;
   color: var(--body);
 }
 
