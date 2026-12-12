@@ -309,6 +309,7 @@ button {
 
 .section-ruled {
   border-top: 1px solid var(--rule);
+  padding-top: clamp(20px, 3vw, 40px);
 }
 
 .section-label {
