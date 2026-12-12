@@ -194,7 +194,7 @@ button {
 }
 
 .hero-title {
-  margin: 0 0 clamp(18px, 2vw, 24px);
+  margin: 0 0 clamp(24px, 2.6vw, 32px);
   font-family: var(--font-display);
   font-size: clamp(40px, 5.2vw, 70px);
   font-weight: 400;
