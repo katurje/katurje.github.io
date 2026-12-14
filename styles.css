@@ -27,7 +27,7 @@
   --muted: #7B7973;
   --rule: #E0DDD7;
 
-  --dark: #0E0E0D;
+  --dark: #141413;
   --dark-rule: #262624;
   --dark-muted: #98968F;
 
@@ -113,16 +113,15 @@ button {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(248, 248, 246, 0.9);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--rule);
+  background: var(--dark);
+  border-bottom: 1px solid var(--dark-rule);
 }
 
 .header-inner {
-  min-height: 68px;
-  padding-top: 25px;
-  padding-bottom: 23px;
+  min-height: 52px;
+  height: 52px;
+  padding-top: 17px;
+  padding-bottom: 16px;
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -138,21 +137,22 @@ button {
 
 .brand-logo {
   display: block;
-  height: 21px;
+  height: 19px;
   width: auto;
   position: relative;
-  top: 4.7px;
+  top: 4.3px;
+  filter: invert(1) brightness(1.06);
 }
 
 .brand-sep {
-  color: var(--muted);
+  color: var(--dark-muted);
 }
 
 .brand-subname {
   font-size: 13px;
   font-weight: 500;
   line-height: 1;
-  color: var(--ink);
+  color: #F8F8F6;
   letter-spacing: 0.01em;
 }
 
@@ -165,13 +165,13 @@ button {
 .site-nav a {
   font-size: 13.5px;
   line-height: 1;
-  color: var(--body);
+  color: rgba(248, 248, 246, 0.72);
   position: relative;
   transition: color 0.2s ease;
 }
 
 .site-nav a:hover {
-  color: var(--ink);
+  color: #FFFFFF;
 }
 
 /* ==========================================================================
@@ -1228,6 +1228,18 @@ a.footer-contact:hover .link-arrow,
 }
 
 @media (max-width: 768px) {
+  .header-inner {
+    min-height: 48px;
+    height: 48px;
+    padding-top: 15px;
+    padding-bottom: 14px;
+  }
+
+  .brand-logo {
+    height: 18px;
+    top: 4px;
+  }
+
   .site-nav,
   .brand-sep {
     display: none;
