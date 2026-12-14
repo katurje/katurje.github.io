@@ -389,20 +389,28 @@ button {
   grid-column: span 6;
 }
 
-/* Equal-height proportional row for vertical fashion pair (WYSH 9:16 + TOPTOP 849:1200) */
+/* Symmetric 50/50 vertical fashion pair — WYSH cover framed to match TOPTOP 849:1200 on desktop (opens in full native 9:16) */
 .works-pair-vertical {
   grid-column: 1 / -1;
   width: 100%;
-  max-width: 1020px;
-  margin: 0 auto;
   display: grid;
-  grid-template-columns: 0.5625fr 0.7075fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(20px, 3vw, 40px);
   align-items: start;
 }
 
 .works-pair-vertical .work-card {
   grid-column: auto !important;
+}
+
+.works-pair-vertical .work-card[data-id="wysh"] .work-media {
+  aspect-ratio: 849 / 1200;
+}
+
+.works-pair-vertical .work-card[data-id="wysh"] .work-poster,
+.works-pair-vertical .work-card[data-id="wysh"] .work-preview-video {
+  object-fit: cover;
+  object-position: 50% 66%;
 }
 
 /* Widescreen 16:9 rows — clean 2-up pairs in exact 16:9 */
@@ -417,8 +425,6 @@ button {
 /* Filtered states */
 .works-list[data-filter="fashion"] .work-card[data-id="zarina"] {
   grid-column: 1 / -1;
-  max-width: 1020px;
-  margin: 0 auto;
 }
 
 .works-list[data-filter="commercial"] .work-card,
@@ -1274,6 +1280,16 @@ a.footer-contact:hover .link-arrow,
   .works-pair-vertical {
     grid-template-columns: 1fr;
     gap: 56px;
+  }
+
+  .works-pair-vertical .work-card[data-id="wysh"] .work-media {
+    aspect-ratio: 9 / 16;
+  }
+
+  .works-pair-vertical .work-card[data-id="wysh"] .work-poster,
+  .works-pair-vertical .work-card[data-id="wysh"] .work-preview-video {
+    object-fit: contain;
+    object-position: center;
   }
 
   .works-list .work-card,
