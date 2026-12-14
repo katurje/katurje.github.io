@@ -618,7 +618,7 @@ button {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(24px, 3vw, 40px) clamp(20px, 3vw, 40px);
-  align-items: end;
+  align-items: start;
   margin-bottom: 56px;
 }
 
@@ -635,6 +635,7 @@ button {
 
 .brands-intro {
   margin: 0;
+  padding-top: 4px;
   font-size: 15px;
   line-height: 1.37;
   color: var(--body);
