@@ -378,7 +378,7 @@ button {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: clamp(56px, 6vw, 88px) clamp(20px, 3vw, 40px);
-  align-items: end;
+  align-items: start;
 }
 
 .work-card {
