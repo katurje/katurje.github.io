@@ -132,7 +132,7 @@ button {
 .brand-lockup {
   display: inline-flex;
   align-items: baseline;
-  gap: 32px;
+  gap: clamp(28px, 5vw, 64px);
   white-space: nowrap;
 }
 
