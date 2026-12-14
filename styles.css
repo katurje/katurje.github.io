@@ -120,17 +120,19 @@ button {
 }
 
 .header-inner {
-  height: 68px;
+  min-height: 68px;
+  padding-top: 25px;
+  padding-bottom: 23px;
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: 24px;
 }
 
 .brand-lockup {
   display: inline-flex;
-  align-items: center;
-  gap: 12px;
+  align-items: baseline;
+  gap: 18px;
   white-space: nowrap;
 }
 
@@ -138,7 +140,8 @@ button {
   display: block;
   height: 21px;
   width: auto;
-  transform: translateY(0.5px);
+  position: relative;
+  top: 4.7px;
 }
 
 .brand-sep {
@@ -155,15 +158,15 @@ button {
 
 .site-nav {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: 32px;
 }
 
 .site-nav a {
   font-size: 13.5px;
+  line-height: 1;
   color: var(--body);
   position: relative;
-  padding-bottom: 2px;
   transition: color 0.2s ease;
 }
 
