@@ -553,13 +553,14 @@ button {
 
 .manifesto-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: clamp(32px, 6vw, 96px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 3vw, 40px) clamp(20px, 3vw, 40px);
   align-items: start;
 }
 
 .manifesto-quote {
   margin: 0;
+  padding-right: clamp(0px, 2.5vw, 32px);
   font-family: var(--font-italic);
   font-style: italic;
   font-size: clamp(21px, 2.2vw, 28px);
@@ -615,14 +616,15 @@ button {
 
 .brands-header {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: clamp(24px, 5vw, 72px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px) clamp(20px, 3vw, 40px);
   align-items: end;
   margin-bottom: 56px;
 }
 
 .brands-headline {
   margin: 0;
+  padding-right: clamp(0px, 2.5vw, 32px);
   font-family: var(--font-italic);
   font-style: italic;
   font-size: clamp(23px, 2.4vw, 31px);
@@ -641,10 +643,14 @@ button {
 .brands-points {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 40px clamp(32px, 5vw, 72px);
+  gap: 40px clamp(20px, 3vw, 40px);
   padding: 40px 0;
   border-top: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
+}
+
+.brand-point {
+  padding-right: clamp(0px, 1.5vw, 20px);
 }
 
 .brand-point h3 {
