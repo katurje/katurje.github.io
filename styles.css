@@ -129,17 +129,16 @@ button {
 
 .brand-lockup {
   display: inline-flex;
-  align-items: baseline;
-  gap: 10px;
+  align-items: center;
+  gap: 12px;
   white-space: nowrap;
 }
 
-.brand-wordmark {
-  font-family: var(--font-sans);
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  line-height: 1;
+.brand-logo {
+  display: block;
+  height: 21px;
+  width: auto;
+  transform: translateY(0.5px);
 }
 
 .brand-sep {
