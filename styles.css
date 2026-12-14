@@ -190,7 +190,7 @@ button {
 }
 
 .hero-kicker {
-  margin: -2px 0 clamp(51px, 5.4vw, 65px);
+  margin: -2px 0 clamp(38px, 4.2vw, 50px);
   font-size: 12.5px;
   line-height: 1;
   letter-spacing: 0.04em;
