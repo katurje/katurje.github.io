@@ -8,7 +8,7 @@ window.PORTFOLIO_DATA = {
   brand: 'КАТЮРЬЕ',
   author: {
     name: 'Екатерина Герасимова',
-    role: 'режиссёр мультимедиа · арт-директор',
+    role: 'Режиссёр мультимедиа · арт-директор',
     city: 'Санкт-Петербург',
     year: '2026',
     portrait: 'media/author/portrait-bw.jpg?v=3',
