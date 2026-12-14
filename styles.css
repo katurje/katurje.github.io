@@ -19,6 +19,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'GilroyLight';
+  src: url('fonts/Gilroy-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #F8F8F6;
   --surface: #FFFFFF;
@@ -33,6 +41,7 @@
 
   --font-display: 'Macherie', Georgia, 'Times New Roman', serif;
   --font-italic: 'GilroyItalic', 'Golos Text', sans-serif;
+  --font-light: 'GilroyLight', 'Golos Text', sans-serif;
   --font-sans: 'Golos Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   --container: 1280px;
@@ -673,8 +682,9 @@ button {
 .brands-formats {
   margin: 28px 0 0;
   font-size: 14px;
+  line-height: 1.42;
   color: var(--muted);
-  max-width: 680px;
+  max-width: none;
 }
 
 /* ==========================================================================
@@ -757,11 +767,11 @@ a.footer-contact:hover,
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-sans);
-  font-size: clamp(15px, 1.3vw, 17px);
-  font-weight: 400;
+  font-family: var(--font-light);
+  font-size: clamp(16px, 1.35vw, 17px);
+  font-weight: 300;
   line-height: 1.3;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.025em;
   color: #F8F8F6;
 }
 
