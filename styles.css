@@ -186,12 +186,13 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1.42fr) minmax(260px, 0.75fr);
   gap: clamp(40px, 5.5vw, 76px);
-  align-items: center;
+  align-items: start;
 }
 
 .hero-kicker {
-  margin: 0 0 clamp(46px, 5vw, 60px);
+  margin: -2px 0 clamp(46px, 5vw, 60px);
   font-size: 12.5px;
+  line-height: 1;
   letter-spacing: 0.04em;
   color: var(--muted);
 }
