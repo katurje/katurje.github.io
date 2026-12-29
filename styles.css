@@ -419,6 +419,9 @@ button {
 .works-list[data-filter="all"] .work-card[data-id="valkyrie"] { grid-column: span 6; }
 .works-list[data-filter="all"] .work-card[data-id="aurum"]    { grid-column: span 6; }
 
+/* Featured widescreen film — full-width in the main and cinema grids */
+.works-list .work-card[data-id="metel"] { grid-column: 1 / -1; }
+
 /* Editorial 3-frame triptych */
 .works-list[data-filter="all"] .work-card[data-id="menshikov"] { grid-column: span 12; }
 
@@ -1356,3 +1359,4 @@ a.footer-contact:hover .link-arrow,
     padding: 24px 16px;
   }
 }
+
